@@ -70,27 +70,6 @@ type HttpToolDefinition struct {
 	Deleted          bool
 }
 
-type Membership struct {
-	ID             uuid.UUID
-	UserID         uuid.NullUUID
-	OrganizationID uuid.NullUUID
-	Role           string
-	CreatedAt      pgtype.Timestamptz
-	UpdatedAt      pgtype.Timestamptz
-	DeletedAt      pgtype.Timestamptz
-	Deleted        bool
-}
-
-type Organization struct {
-	ID        uuid.UUID
-	Name      string
-	Slug      string
-	CreatedAt pgtype.Timestamptz
-	UpdatedAt pgtype.Timestamptz
-	DeletedAt pgtype.Timestamptz
-	Deleted   bool
-}
-
 type Project struct {
 	ID             uuid.UUID
 	OrganizationID uuid.NullUUID
@@ -98,15 +77,4 @@ type Project struct {
 	UpdatedAt      pgtype.Timestamptz
 	DeletedAt      pgtype.Timestamptz
 	Deleted        bool
-}
-
-type User struct {
-	ID           uuid.UUID
-	Email        string
-	Verification uuid.UUID
-	VerifiedAt   pgtype.Timestamptz
-	CreatedAt    pgtype.Timestamptz
-	UpdatedAt    pgtype.Timestamptz
-	DeletedAt    pgtype.Timestamptz
-	Deleted      bool
 }
