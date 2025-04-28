@@ -28,7 +28,7 @@ import { Result } from "../types/fp.js";
  * getDeployment deployments
  *
  * @remarks
- * Create a deployment to load tool definitions.
+ * Get a deployment by its ID.
  */
 export function deploymentsGetById(
   client: GramCore,
