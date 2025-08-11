@@ -90,7 +90,7 @@ async function $do(
   const path = pathToFunc("/rpc/auth.callback")();
 
   const query = encodeFormQuery({
-    "id_token": payload.id_token,
+    "code": payload.code,
   });
 
   const headers = new Headers(compactMap({
